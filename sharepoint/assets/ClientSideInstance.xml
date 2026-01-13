@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Elements xmlns="http://schemas.microsoft.com/sharepoint/">
+    <ClientSideComponentInstance
+        Title="Navigations"
+        Location="ClientSideExtension.ApplicationCustomizer"
+        ComponentId="8e0d74ae-70af-4c76-ae63-1c34b621b264"
+        Properties="{&quot;testMessage&quot;:&quot;Test message&quot;}">
+    </ClientSideComponentInstance>
+</Elements>

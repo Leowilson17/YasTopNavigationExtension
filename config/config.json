@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "navigations-application-customizer": {
+      "components": [
+        {
+          "entrypoint": "./lib/extensions/navigations/NavigationsApplicationCustomizer.js",
+          "manifest": "./src/extensions/navigations/NavigationsApplicationCustomizer.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "NavigationsApplicationCustomizerStrings": "lib/extensions/navigations/loc/{locale}.js"
+  }
+}

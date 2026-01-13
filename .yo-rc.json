@@ -1,0 +1,17 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "version": "1.14.0",
+    "libraryName": "yas-navigation",
+    "libraryId": "4215d830-c916-4bf9-b5a8-9056ae8b2e53",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "YASNavigation",
+    "solutionShortDescription": "YASNavigation description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "extension",
+    "extensionType": "ApplicationCustomizer"
+  }
+}

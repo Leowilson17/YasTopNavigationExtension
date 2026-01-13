@@ -1,0 +1,29 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/core-build/serve.schema.json",
+  "port": 4321,
+  "https": true,
+  "serveConfigurations": {
+    "default": {
+      "pageUrl": "https://yasholding.sharepoint.com//sites/GroupnetIT",
+      "customActions": {
+        "8e0d74ae-70af-4c76-ae63-1c34b621b264": {
+          "location": "ClientSideExtension.ApplicationCustomizer",
+          "properties": {
+            "testMessage": "Test message"
+          }
+        }
+      }
+    },
+    "navigations": {
+      "pageUrl": "https://yasholding.sharepoint.com//sites/GroupnetIT",
+      "customActions": {
+        "8e0d74ae-70af-4c76-ae63-1c34b621b264": {
+          "location": "ClientSideExtension.ApplicationCustomizer",
+          "properties": {
+            "testMessage": "Test message"
+          }
+        }
+      }
+    }
+  }
+}
